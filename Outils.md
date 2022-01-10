@@ -6,4 +6,4 @@
 ***
 
 ### MANAGMENTS:
-* Gantt diagrams: [Monday](https://monday.com)
+* Gantt diagrams: [Monday](https://monday.com) ou [fleme](https://instagantt.com/)
