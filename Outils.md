@@ -5,4 +5,4 @@
 ***
 
 ### MANAGMENTS:
-* Gantt diagrams: [Monday](https://monday.com/boards/2126088224)
+* Gantt diagrams: [Monday](https://monday.com)
