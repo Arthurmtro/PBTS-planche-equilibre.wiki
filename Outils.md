@@ -1,6 +1,6 @@
 ### CODE:
 * IDE: [Visual Studio Code](https://code.visualstudio.com/download) (click to install)
-* VSC: [Git CLI](https://git-scm.com/download/win)
+* VSC: [Git CLI](https://git-scm.com/download/win) [Git Desktop](https://desktop.github.com/)
 
 ***
 
