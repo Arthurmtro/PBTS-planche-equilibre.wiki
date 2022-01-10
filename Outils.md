@@ -1,8 +1,3 @@
-# Definition des outils
-
-
-
-
 ### CODE:
 * IDE: [Visual Studio Code](https://code.visualstudio.com/download) (click to install)
 * VSC: [Git CLI](https://git-scm.com/download/win)
