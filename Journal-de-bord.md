@@ -26,10 +26,6 @@ A faire:
 * tester le prog sur rasberry en node 
 * commencer le powerpoint en pour tous les 4 et voire avant revu 1 et 2 partie perso 
 
-Problemes / solutions :
-
-
-Autre: 
 
 ***
 
@@ -51,8 +47,7 @@ A faire:
 
 
 Problemes / solutions: 
-*-faire de sauvegarede de la raseberry 
+* faire de sauvegarede de la raseberry 
 
-Autre:
 
 ***
