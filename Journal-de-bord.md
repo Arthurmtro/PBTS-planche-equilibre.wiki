@@ -36,13 +36,13 @@ Autre:
 ## Date:11/01/2022
 
 Fait:
-*-plateforme gethub fait mais reste Les optimisation avec tout les URL utiliser pour chaque partie 
-*-raspberry logiciel fini et tester 
-*-connection a distance ok avec le hoste name 
-*-powerpoint commencer qui suit charte graphique site décide 
-*-diagramme de bloque fait mais a verife 
-*-mise a jour git hub
-*-pouvoire allumer la LED directement avec la raspberry
+* b-plateforme gethub fait mais reste Les optimisation avec tout les URL utiliser pour chaque partie 
+* -raspberry logiciel fini et tester 
+* -connection a distance ok avec le hoste name 
+* -powerpoint commencer qui suit charte graphique site décide 
+* -diagramme de bloque fait mais a verife 
+* -mise a jour git hub
+* -pouvoire allumer la LED directement avec la raspberry
 
 
 A faire:
