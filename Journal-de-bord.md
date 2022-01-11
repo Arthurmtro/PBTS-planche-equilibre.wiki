@@ -15,16 +15,16 @@ recement:
 ## Date:10/01/2022 
 
 Fait:  
--Creation de la Doc et connexion avec le WIKI
--Gestion des fichiers: Arborescences, Nommage, Numero de version, sauvegardes avec retouche au cours du projet 
--Anticiper: Peut-ton retrouver le rasberry par barre d'adresse ?? oui le test a été fait  
--def objectif pour github et mise en place du projet
+* Creation de la Doc et connexion avec le WIKI
+* Gestion des fichiers: Arborescences, Nommage, Numero de version, sauvegardes avec retouche au cours du projet 
+* Anticiper: Peut-ton retrouver le rasberry par barre d'adresse ?? oui le test a été fait  
+* def objectif pour github et mise en place du projet
 
 A faire:
--diagramme de gant
--Communication node et hard tester si possibilités de communication et si oui voir si la gestion des timings
--tester le prog sur rasberry en node 
--commencer le powerpoint en pour tous les 4 et voire avant revu 1 et 2 partie perso 
+* diagramme de gant
+* Communication node et hard tester si possibilités de communication et si oui voir si la gestion des timings
+* tester le prog sur rasberry en node 
+* commencer le powerpoint en pour tous les 4 et voire avant revu 1 et 2 partie perso 
 
 Problemes / solutions :
 
@@ -36,18 +36,18 @@ Autre:
 ## Date:11/01/2022
 
 Fait:
-* b-plateforme gethub fait mais reste Les optimisation avec tout les URL utiliser pour chaque partie 
-* -raspberry logiciel fini et tester 
-* -connection a distance ok avec le hoste name 
-* -powerpoint commencer qui suit charte graphique site décide 
-* -diagramme de bloque fait mais a verife 
-* -mise a jour git hub
-* -pouvoire allumer la LED directement avec la raspberry
+* plateforme gethub fait mais reste Les optimisation avec tout les URL utiliser pour chaque partie 
+* raspberry logiciel fini et tester 
+* connection a distance ok avec le hoste name 
+* powerpoint commencer qui suit charte graphique site décide 
+* diagramme de bloque fait mais a verife 
+* mise a jour git hub
+* pouvoire allumer la LED directement avec la raspberry
 
 
 A faire:
-*-finir Gantt et tout les diagramme du wiki 
-*-sauvegarde raseberry faire des copie pour sécuriser le travail fait
+* finir Gantt et tout les diagramme du wiki 
+* sauvegarde raseberry faire des copie pour sécuriser le travail fait
 
 
 Problemes / solutions: 
