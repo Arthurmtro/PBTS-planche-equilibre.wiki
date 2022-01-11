@@ -9,3 +9,5 @@ Voici le lien de la documentation world du projet : _[DOC](https://saintgab-my.s
 Lien du trello avec d'autres informations: [TRELLO](https://trello.com/b/4UiY4Bz5/project-management)
 
 Lien du PowerPoint: [Oral](https://saintgab-my.sharepoint.com/:p:/g/personal/amonteir_saint-gab_com/ERXbDG-X0sxKmkxXg7VWjA4B7X9RZVPHaleRFxS2czeCXg?e=OfNoLy)
+
+Lien diagramme de Gantt: [Gantt](https://app.instagantt.com/)
