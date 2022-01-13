@@ -51,3 +51,18 @@ Problemes / solutions:
 
 
 ***
+
+## Date: 12/01/2022
+
+Fait:
+* carte micro SD corrompue donc refaire une carte pour la Raspberry
+* début formation node.js 
+* recherche fonctionnement 
+
+A faire:
+
+Problemes / solutions:
+
+Autre:
+
+***
