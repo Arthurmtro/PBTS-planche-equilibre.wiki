@@ -67,3 +67,16 @@ Problemes / solutions:
 
 
 ***
+
+## Date: 13/01/2022
+
+Fait:
+* mise a jour code LED
+* continue les cours node.js
+* réinstallation Raspberry et regarder le fonctionnement carte cerveau moteur
+
+Problemes / solutions: 
+* LED qui clignote quand on veut l'allumer 
+
+
+***
