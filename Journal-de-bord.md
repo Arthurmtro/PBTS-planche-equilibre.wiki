@@ -60,9 +60,10 @@ Fait:
 * recherche fonctionnement 
 
 A faire:
+* refaire clignoter une LED depuis la page web 
 
-Problemes / solutions:
+Problemes / solutions: 
+* micro SD corrompue
 
-Autre:
 
 ***
