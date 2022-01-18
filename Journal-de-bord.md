@@ -80,3 +80,18 @@ Problemes / solutions:
 
 
 ***
+
+## Date: 18/01/2022
+
+Fait:
+* premier mouvement du vérin 
+* première maquette de l'IHM
+* intégration de l'achri node final 
+* continuité du diapo 
+
+
+A faire:
+* rasb de Matthieu 
+* doc Damdam a fair de toute l'instal 
+
+***
