@@ -14,4 +14,4 @@ Lien diagramme de Gantt: [Gantt](https://app.instagantt.com/)
 
 Lien diagramme de déploiement: [DEPLOIEMENT](https://lucid.app/lucidchart/88c8d746-9707-4ffd-b5e0-995ffc04648e/edit?invitationId=inv_b521b8c3-aefa-4c1a-af42-0c1b00059e77) 
 
-Lien V1 de l'IH:  [DEPLOIEMENT](https://www.figma.com/file/mg2b5u23RyKujBnErysb5A/Untitled?node-id=1%3A4) 
+Lien V1 de l'IHM: [Figma](https://www.figma.com/file/mg2b5u23RyKujBnErysb5A/Untitled?node-id=1%3A4) 
