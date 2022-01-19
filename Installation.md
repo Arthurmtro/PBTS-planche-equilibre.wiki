@@ -26,6 +26,7 @@ par
 ```bash
 PermitRootLogin yes
 ```
+Désormais vous pouvez vous connecter au compte root via SSH
 
 ## Mettre à jour la Raspberry
 ```bash
@@ -75,5 +76,3 @@ yarn start:api
 # (Optionnel) Lancer uniquement le client
 yarn start:client
 ```
-
-Désormais vous pouvez vous connecter au compte root via SSH
