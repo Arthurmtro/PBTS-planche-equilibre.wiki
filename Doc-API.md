@@ -1,6 +1,9 @@
 # Documentation API V1
 
 ## Fetch Cylinders Infos
-verbe: **get**\n
-format: api_url/fetchCylindersInfos\n
-response: \n
+
+verbe: **get**
+
+format: api_url/fetchCylindersInfos
+
+response: 
