@@ -4,6 +4,6 @@
 
 verbe: **get**
 
-format: api_url/fetchCylindersInfos
+format: **api_url/fetchCylindersInfos**
 
 response: 
