@@ -12,7 +12,7 @@ Lien du PowerPoint: [Oral](https://saintgab-my.sharepoint.com/:p:/g/personal/amo
 
 Lien diagramme de Gantt: [Gantt](https://app.instagantt.com/)
 
-Lien diagramme de déploiement: [DEPLOIEMENT](https://lucid.app/lucidchart/88c8d746-9707-4ffd-b5e0-995ffc04648e/edit?invitationId=inv_b521b8c3-aefa-4c1a-af42-0c1b00059e77)  **_Deprecated_**
+Lien diagramme de déploiement: [DEPLOIEMENT](https://lucid.app/lucidchart/88c8d746-9707-4ffd-b5e0-995ffc04648e/edit?invitationId=inv_b521b8c3-aefa-4c1a-af42-0c1b00059e77)  **_-- Deprecated_**
 
 Lien Diagramme d'utilisation: [UTILISATION](https://lucid.app/lucidchart/30102466-1391-4661-8445-9dd1141189ae/edit?invitationId=inv_c6dc909b-cf98-45f7-b5de-11b4816145ad)
 
