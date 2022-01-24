@@ -105,14 +105,10 @@ En cours:
 * intégration de la maquette 
 * optimisation programme raspberry 
 * documentions du fonctionne biblio paramètre planche 
+
 A faire: 
 * intégration de la maquette 
 * compléter doc 
 * définir la page configuration de l'IHM
-
-
-
-
-Autre:
 
 ***
