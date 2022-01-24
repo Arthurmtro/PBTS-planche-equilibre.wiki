@@ -95,3 +95,24 @@ A faire:
 * doc Damdam a fair de toute l'instal 
 
 ***
+
+## Date: 24/01/2022
+
+Fait: 
+* la maquette est finit sauf la page config a définir en fonction des paramètre 
+
+En cours:
+* intégration de la maquette 
+* optimisation programme raspberry 
+* documentions du fonctionne biblio paramètre planche 
+A faire: 
+* intégration de la maquette 
+* compléter doc 
+* définir la page configuration de l'IHM
+
+
+
+
+Autre:
+
+***
