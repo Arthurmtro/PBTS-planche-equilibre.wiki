@@ -112,3 +112,18 @@ A faire:
 * définir la page configuration de l'IHM
 
 ***
+
+## Date: 25/01/2022
+
+En cours:
+* optimisation du code ras 
+* connexion json pour stockage des donné de profile 
+* adaptation code ras pour node  
+* début de l'IHM
+* recherche calcul angle de la planche 
+
+A faire:
+* finir IHM partie config 
+* diapo a finir 
+
+***
