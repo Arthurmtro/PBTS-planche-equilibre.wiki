@@ -127,3 +127,17 @@ A faire:
 * diapo a finir 
 
 ***
+
+## Date: 26/01/2022
+
+En cours:
+* l'IHM
+* calcul angle de la planche 
+* temp total d'un profile 
+* connexion IHM et API
+
+A faire:
+* l'IHM
+* temp total d'un profile 
+
+***
