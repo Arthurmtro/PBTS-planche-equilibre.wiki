@@ -141,6 +141,12 @@ A faire:
 * temp total d'un profile 
 
 ***
+## Date: 30/01/2022
+
+Fait: 
+* diapo première revue de projet 
+* préparation revue de projet 
+***
 
 ## Date: 01/02/2022
 
