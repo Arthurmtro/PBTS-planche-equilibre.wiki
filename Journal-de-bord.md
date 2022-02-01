@@ -141,3 +141,18 @@ A faire:
 * temp total d'un profile 
 
 ***
+
+## Date: 01/02/2022
+
+Fait: 
+* diapo première revue de projet 
+
+A faire: 
+* mettre plus de contexte dans les présentation de chaque personne de l'équipe 
+* prendre en compte le gyroscope manquant dans le projet pour remonter + d'info/ stat pour l'IHP
+
+Problemes / solutions: 
+* revoir diapo pour le faire évoluer 
+
+
+***
