@@ -162,3 +162,31 @@ Problemes / solutions:
 
 
 ***
+## Date: 2/03/2022
+
+Fait: 
+* on a refait la question du time pour une meilleur gestion du temps
+* création de nouveau profile de démo
+  
+
+A faire:
+* avancer l'IHM
+
+
+***
+
+## Date: 3/03/2022
+
+Fait: 
+* on a refait la question du time pour une meilleur gestion du temps
+* test des profile et de leur temp total avec calcule de vitesse réelle des verin 
+* IHM gestion des barre du haut/de gauche 
+  
+A faire:
+* !! maths calcul de l'angle!!!! 
+* avancer l'IHM partie config/ running et amélioration de fluidité IHM  
+* création des profile par l'utilisateur
+* affichage 3D 
+
+
+***
