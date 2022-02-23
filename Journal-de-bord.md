@@ -162,7 +162,7 @@ Problemes / solutions:
 
 
 ***
-## Date: 2/03/2022
+## Date: 2/02/2022
 
 Fait: 
 * on a refait la question du time pour une meilleur gestion du temps
@@ -175,7 +175,7 @@ A faire:
 
 ***
 
-## Date: 3/03/2022
+## Date: 3/02/2022
 
 Fait: 
 * on a refait la question du time pour une meilleur gestion du temps
@@ -188,5 +188,22 @@ A faire:
 * création des profile par l'utilisateur
 * affichage 3D 
 
+
+***
+Template
+## Date: 22/02/2022
+
+Fait:
+* début calcule inclinaison planche 
+* retouche api
+* avancement IHM
+
+
+A faire:
+* finir les calcul 
+
+
+
+Autre:
 
 ***
