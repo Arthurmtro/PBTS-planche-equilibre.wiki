@@ -203,7 +203,24 @@ A faire:
 * finir les calcul 
 
 
+***
+Template
+## Date: 23/02/2022
 
-Autre:
+Fait:
+ * recherche maths pour calcul de l'inclinaison avec prof de maths
+A faire:
+* intégrée l'accéléromètre 
+* finir IHM
+***
+Template
+## Date: 
+
+Fait:
+* discutions du pb de l'inclinaison avec le prof de maths et un prof de CPI 
+
+A faire:
+* trouver un solution qui nous plais le plus
+
 
 ***
