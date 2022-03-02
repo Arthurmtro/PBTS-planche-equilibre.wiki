@@ -224,3 +224,14 @@ A faire:
 
 
 ***
+
+## Date: 02/03/2022
+
+Fait: 
+* creation IHM pour modifier les profiles
+* integration websocket
+* adaptation et trie des fonction et connection des partie pour accéléromètre 
+
+A faire:
+
+***
