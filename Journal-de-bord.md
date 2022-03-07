@@ -242,8 +242,6 @@ En cours:
 * websocket
 * page Edite Profile
 * optimisation code 
-* plante verte 
-![](https://bergamotte.imgix.net/4cvq9as2i469i3cxklty1qzdzktw?ixlib=rails-4.2.0&auto=format%2Ccompress&fit=crop&q=65&ar=4%3A5)
 
 
 ***
