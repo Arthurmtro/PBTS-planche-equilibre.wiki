@@ -245,3 +245,15 @@ En cours:
 
 
 ***
+
+## Date: 14/03/2022
+
+En cours:
+* remettre en fonctionnement la planche avec nouvelle alimentation et la nouvelle carte 
+* page édit/création profile
+
+A faire:
+* tous remettre sur l'alimentation du pc 
+
+
+***
