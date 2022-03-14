@@ -190,7 +190,7 @@ A faire:
 
 
 ***
-Template
+
 ## Date: 22/02/2022
 
 Fait:
@@ -204,7 +204,7 @@ A faire:
 
 
 ***
-Template
+
 ## Date: 23/02/2022
 
 Fait:
@@ -213,7 +213,7 @@ A faire:
 * intégrée l'accéléromètre 
 * finir IHM
 ***
-Template
+
 ## Date: 
 
 Fait:
