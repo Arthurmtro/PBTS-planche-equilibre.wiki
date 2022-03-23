@@ -257,3 +257,13 @@ A faire:
 
 
 ***
+Template
+## Date: 23/03/2022
+
+
+En cours:
+* modification IHM de nouvelle roulis
+* ajout d'un accéléromètre sur un vérin 
+
+
+***
