@@ -12,7 +12,7 @@ Lien du PowerPoint: [OLD](https://saintgab-my.sharepoint.com/:p:/g/personal/amon
 /
 [NEW](https://saintgab-my.sharepoint.com/:p:/g/personal/dduberne_saint-gab_com/EdqpqEGitW1OqzjRVX0vfGYBs3avSSfBWgiXRBCoFlLIOA?e=CypIYD)
 
-Lien diagramme de Gantt: [Gantt](https://app.instagantt.com/) A FAIRE !!!!!!!!!
+Lien diagramme de Gantt: [Gantt](https://www.monday.com/lang/fr/)
 
 Lien Diagramme de : [fonctionnement](https://lucid.app/lucidchart/aaa2b26f-795a-4bc5-a016-fc3520726fa9/edit?page=0_0&invitationId=inv_d0820577-56b9-4aab-bd93-07134d41fae2#)
 
