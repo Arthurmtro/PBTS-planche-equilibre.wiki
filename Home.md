@@ -12,8 +12,8 @@ Lien du PowerPoint: [Oral](https://saintgab-my.sharepoint.com/:p:/g/personal/amo
 
 Lien diagramme de Gantt: [Gantt](https://app.instagantt.com/)
 
-Lien diagramme de déploiement: [DEPLOIEMENT](https://lucid.app/lucidchart/88c8d746-9707-4ffd-b5e0-995ffc04648e/edit?invitationId=inv_b521b8c3-aefa-4c1a-af42-0c1b00059e77)  **_-- Deprecated_**
+Lien Diagramme de : [fonctionnement](https://lucid.app/lucidchart/aaa2b26f-795a-4bc5-a016-fc3520726fa9/edit?page=0_0&invitationId=inv_d0820577-56b9-4aab-bd93-07134d41fae2#)
 
-Lien Diagramme d'utilisation: [UTILISATION](https://lucid.app/lucidchart/30102466-1391-4661-8445-9dd1141189ae/edit?invitationId=inv_c6dc909b-cf98-45f7-b5de-11b4816145ad)
+Lien Diagramme de : [classes de l'api](https://lucid.app/lucidchart/09fac787-36f8-466a-a1cb-1f1e1741fe04/edit?page=HWEp-vi-RSFO&invitationId=inv_4f54a582-8a81-403a-b84f-c7c7d8f8fb0b#)
 
 Lien V1 de l'IHM: [Figma](https://www.figma.com/file/mg2b5u23RyKujBnErysb5A/Untitled?node-id=1%3A4) 
