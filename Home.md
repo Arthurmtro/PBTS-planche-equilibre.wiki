@@ -8,8 +8,9 @@ Voici le lien de la documentation world du projet : _[DOC](https://saintgab-my.s
 
 Lien du trello avec d'autres informations: [TRELLO](https://trello.com/b/4UiY4Bz5/project-management)
 
-Lien du PowerPoint: [Oral **OLD**](https://saintgab-my.sharepoint.com/:p:/g/personal/amonteir_saint-gab_com/ERXbDG-X0sxKmkxXg7VWjA4B7X9RZVPHaleRFxS2czeCXg?e=OfNoLy)
-[Oral **NEW**](https://saintgab-my.sharepoint.com/:p:/g/personal/dduberne_saint-gab_com/EdqpqEGitW1OqzjRVX0vfGYBs3avSSfBWgiXRBCoFlLIOA?e=CypIYD)
+Lien du PowerPoint: [**OLD**](https://saintgab-my.sharepoint.com/:p:/g/personal/amonteir_saint-gab_com/ERXbDG-X0sxKmkxXg7VWjA4B7X9RZVPHaleRFxS2czeCXg?e=OfNoLy) 
+/
+[**NEW**](https://saintgab-my.sharepoint.com/:p:/g/personal/dduberne_saint-gab_com/EdqpqEGitW1OqzjRVX0vfGYBs3avSSfBWgiXRBCoFlLIOA?e=CypIYD)
 
 Lien diagramme de Gantt: [Gantt](https://app.instagantt.com/) A FAIRE !!!!!!!!!
 
