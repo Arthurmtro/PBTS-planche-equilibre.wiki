@@ -10,7 +10,7 @@ Lien du trello avec d'autres informations: [TRELLO](https://trello.com/b/4UiY4Bz
 
 Lien du PowerPoint: [Oral](https://saintgab-my.sharepoint.com/:p:/g/personal/amonteir_saint-gab_com/ERXbDG-X0sxKmkxXg7VWjA4B7X9RZVPHaleRFxS2czeCXg?e=OfNoLy)
 
-Lien diagramme de Gantt: [Gantt](https://app.instagantt.com/)
+Lien diagramme de Gantt: [Gantt](https://app.instagantt.com/) A FAIRE !!!!!!!!!
 
 Lien Diagramme de : [fonctionnement](https://lucid.app/lucidchart/aaa2b26f-795a-4bc5-a016-fc3520726fa9/edit?page=0_0&invitationId=inv_d0820577-56b9-4aab-bd93-07134d41fae2#)
 
