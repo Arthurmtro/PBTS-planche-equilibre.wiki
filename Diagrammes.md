@@ -4,7 +4,7 @@ Diagramme de classe API
 Diagramme de fonctionnement
 [Diagramme de fonctionnement (1).pdf](https://github.com/Arthurmtro/PBTS-planche-equilibre/files/8415567/Diagramme.de.fonctionnement.1.pdf)
 
-## Files
+## Editions
 
 Lien diagramme de Gantt: [Gantt](https://auth.monday.com/auth/login_monday)
 
