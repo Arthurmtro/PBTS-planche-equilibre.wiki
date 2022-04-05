@@ -26,20 +26,20 @@ We simulate a request to the route: get `/init`
 
 We simulate a request to the route: post `/create-profile`
 with params
-`{\
-\
-  label: "jest test of the dead",\
-\
+`{
+
+  label: "jest test of the dead",
+
   actions: [
-\
+
   { cylinderId: 0, commands: [{ action: "stop", time: 8975, speed: 1, opening: 1 }] },
-\
+
   { cylinderId: 1, commands: [] },
-\
+
   { cylinderId: 2, commands: [] },
-\
+
  ],
-\
+
 }`
 
 ### Expected to return status code 200
