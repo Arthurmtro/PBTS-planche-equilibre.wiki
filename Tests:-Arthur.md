@@ -26,7 +26,7 @@ We simulate a request to the route: get `/init`
 
 We simulate a request to the route: post `/create-profile`
 with params
-`{ \n
+`{ <br />
   label: "jest test of the dead",
   actions: [
   { cylinderId: 0, commands: [{ action: "stop", time: 8975, speed: 1, opening: 1 }] },
