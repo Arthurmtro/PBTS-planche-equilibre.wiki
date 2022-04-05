@@ -45,7 +45,7 @@ with params
 
 ## Tests 4
 ### Create Profile with error
-### Should respond with a 400 status code
+### Should respond with a 400 status code because their is no actions
 
 We simulate a request to the route: post `/create-profile` with an error "No commands"
 with params
