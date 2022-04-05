@@ -26,7 +26,8 @@ We simulate a request to the route: get `/init`
 
 We simulate a request to the route: post `/create-profile`
 with params
-`{
+`
+{
 
   label: "jest test of the dead",
 
@@ -40,7 +41,8 @@ with params
 
  ],
 
-}`
+}
+`
 
 ### Expected to return status code 200
 
