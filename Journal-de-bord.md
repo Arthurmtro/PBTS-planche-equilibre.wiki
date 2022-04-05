@@ -267,3 +267,16 @@ En cours:
 
 
 ***
+
+Template
+## Date: 05/04/2022
+
+Fait: 
+* test unitaire de chacun 
+* passage revue 3
+
+A faire:
+* plus pousser l'analise (UML fonctionnel) en général a faire ou a retoucher 
+
+
+***
