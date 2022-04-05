@@ -26,9 +26,9 @@ We simulate a request to the route: get `/init`
 
 We simulate a request to the route: post `/create-profile`
 with params
-`{  
+`{\
 \
-  label: "jest test of the dead",  
+  label: "jest test of the dead",\
 \
   actions: [
 \
