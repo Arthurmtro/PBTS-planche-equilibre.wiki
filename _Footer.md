@@ -3,6 +3,6 @@
 * MONTEIRO Arthur
 * DUBERNET DAMIEN
 * LANDREAU Mathis
-* QUEREL Matthieux
+* _QUEREL Matthieux_
 
 ![meme](https://i.imgflip.com/4ueda0.jpg)
